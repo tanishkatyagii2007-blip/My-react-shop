@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui;
+}
+
+/* Dark mode ko class-based banane ke liye ye add karein */
+@variant dark (&:where(.dark, .dark *));
